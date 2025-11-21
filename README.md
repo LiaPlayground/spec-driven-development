@@ -246,6 +246,13 @@ workflow:
         - set-timelines
 ```
 
+### Bundles
+
+    --{{0}}--
+Bundles sind vordefinierte Sammlungen von Agenten, Templates, Tasks und Workflows, die zusammen eine spezifische Funktionalität oder einen Anwendungsfall abdecken. Sie ermöglichen es, komplexe Entwicklungsprozesse schnell zu starten, indem sie alle notwendigen Komponenten in einem Paket bereitstellen.
+
+https://raw.githubusercontent.com/LiaScript/teaching-agent/refs/heads/main/.github/copilot-instructions.md
+
 ## Teaching-Agent
 
 ### Vorbereitung
